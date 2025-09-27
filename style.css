@@ -1,0 +1,52 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+body {
+    background: linear-gradient(135deg, #232526, #414345);
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+.container {
+    text-align: center;
+    max-width: 400px;
+    padding: 20px;
+}
+h1 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+p {
+    margin-bottom: 20px;
+    font-size: 16px;
+}
+.botao {
+    display: block;
+    background: white;
+    color: black;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+.botao:hover {
+    background: #ffcc00;
+    transform: scale(1.05);
+}
+.profile-pic {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    display: block;
+    margin: 30px auto 20px auto;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
